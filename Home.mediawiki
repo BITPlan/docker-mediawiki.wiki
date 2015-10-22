@@ -2,6 +2,7 @@ Welcome to the docker-mediawiki wiki!
 
 === how long does the installation take? ===
 A first build on a Mac mini might show:
-build took 1 minutes and 27 seconds.
+<pre>build took 1 minutes and 27 seconds.</pre>
 
 Rebuilding is much faster:
+<pre>build took 0 minutes and 1 seconds.</pre>
